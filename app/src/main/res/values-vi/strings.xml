@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OnlineOrderManager</string>
+    <string name="orderConfirmation">Xác nhận đơn</string>
+    <string name="toBeConfirmed">Chờ xác nhận</string>
+    <string name="confirmed">Đã xác nhận</string>
+    <string name="dineIn">Tại chỗ</string>
+    <string name="pickUp">Mang về</string>
+    <string name="delivery">Giao hàng</string>
+    <string name="confirm">Xác nhận</string>
+    <string name="cancelOrder">Hủy đơn</string>
+    <string name="cancelledOrders">Đơn đã hủy</string>
+    <string name="table">Bàn</string>
+    <string name="noOrderToDisplay">Không có đơn để hiển thị</string>
+</resources>

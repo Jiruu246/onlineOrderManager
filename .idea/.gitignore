@@ -1,0 +1,9 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+/modules/
+compiler.xml
+deploymentTargetSelector.xml
+deviceManager.xml
+migrations.xml
+AndroidProjectSystem.xml

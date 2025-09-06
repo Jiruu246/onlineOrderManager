@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">OnlineOrderManager</string>
+    <string name="orderConfirmation">Order Confirmation</string>
+    <string name="toBeConfirmed">To be confirmed</string>
+    <string name="confirmed">Confirmed</string>
+    <string name="dineIn">Dine In</string>
+    <string name="pickUp">Pick Up</string>
+    <string name="delivery">Delivery</string>
+    <string name="confirm">Confirm</string>
+    <string name="cancelOrder">Cancel Order</string>
+    <string name="cancelledOrders">Cancelled Orders</string>
+    <string name="table">Table</string>
+    <string name="noOrderToDisplay">No orders to display</string>
+</resources>
